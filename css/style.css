@@ -29,7 +29,7 @@ textarea.inp { width: 100%; resize: vertical; }
 /* ---- Login ---- */
 .login-wrap { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at 20% 20%, #dbeafe, transparent 50%), radial-gradient(circle at 80% 80%, #dcfce7, transparent 50%), var(--bg); }
 .login-card { display: grid; grid-template-columns: 1fr 1fr; max-width: 980px; width: 100%; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 20px 60px rgba(15,23,42,.15); }
-.login-left { background: linear-gradient(150deg, #1e3a8a, #2563eb 60%, #0ea5e9); color: #fff; padding: 44px 40px; display: flex; flex-direction: column; gap: 16px; }
+.login-left { background: linear-gradient(150deg, #1e3a8a, #2563eb 60%, #0ea5e9); color: #fff; padding: 44px 40px; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
 .login-left h1 { font-size: 26px; line-height: 1.25; } .login-left p { opacity: .9; }
 .mini-flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; }
 .mini-flow span { background: rgba(255,255,255,.16); padding: 4px 10px; border-radius: 99px; font-size: 12.5px; font-weight: 600; }

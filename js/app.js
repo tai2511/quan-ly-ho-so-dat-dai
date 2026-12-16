@@ -117,9 +117,7 @@ function loginHTML() {
     <div class="login-left">
       <div class="logo big">ĐĐ</div>
       <h1>Hệ thống Quản lý Hồ sơ Đo đạc</h1>
-      <p>Theo dõi tiến độ từng hồ sơ từ lúc tiếp nhận đến khi hoàn tất. Mỗi người một tài khoản, chỉ thấy công việc của mình – Sếp xem toàn bộ.</p>
       <div class="mini-flow">${['Tiếp nhận', 'Phân công', 'Đo đạc', 'Trình ký', 'Thu tiền', 'DV ra sổ', 'Hoàn tất'].map(s => `<span>${s}</span>`).join('<i>→</i>')}</div>
-      <div class="demo-note">⚠ Đây là <b>bản demo tĩnh</b> để xác nhận nghiệp vụ. Dữ liệu là giả lập, lưu trên trình duyệt.</div>
     </div>
     <div class="login-right">
       <h2>Đăng nhập</h2>
@@ -391,26 +389,13 @@ function flowHTML() {
       <div class="fb-label">Hồ sơ <b>KHÔNG</b> làm dịch vụ ➜ ${node('hoan_tat', 'Kết thúc hồ sơ.')}</div>
       <div class="fb-label">Hồ sơ <b>CÓ</b> làm dịch vụ ➜ <div class="flow">${node('dv_bao_gia', 'Nhung báo giá dịch vụ, thu tạm ứng.')}<i class="arr">➜</i>${node('dv_dang_lam', 'Nhung làm hồ sơ ra sổ.')}<i class="arr">➜</i>${node('dv_tra_so', 'Trả sổ cho khách, thu nốt tiền.')}<i class="arr">➜</i>${node('hoan_tat', 'Kết thúc hồ sơ.')}</div></div>
     </div></div>
-  <div class="grid2">
     <div class="card"><h3>🔐 Phân quyền theo tài khoản</h3><table class="tbl"><thead><tr><th>Tài khoản</th><th>Được xem</th><th>Được thao tác</th></tr></thead><tbody>
       <tr><td><b>Ngân</b></td><td>Hồ sơ mình tiếp nhận</td><td>Tiếp nhận hồ sơ, thu tiền đo, thu nợ phí đo</td></tr>
       <tr><td><b>A Hiệu</b></td><td>Toàn bộ hồ sơ đo</td><td>Phân công người đo, đặt hạn</td></tr>
       <tr><td><b>A Huy, A Thắng</b></td><td>Chỉ hồ sơ được giao</td><td>Báo hoàn thành đo, chuyển trình ký</td></tr>
       <tr><td><b>A Trường</b></td><td>Hồ sơ được giao + hồ sơ chờ trình ký</td><td>Đo + Trình ký / Trả lại sửa</td></tr>
       <tr><td><b>Nhung</b></td><td>Hồ sơ có làm dịch vụ</td><td>Báo giá, làm sổ, thu tiền dịch vụ</td></tr>
-      <tr><td><b>Sếp</b></td><td>Toàn bộ</td><td>Xem báo cáo, tài chính, nhắc việc</td></tr></tbody></table></div>
-    <div class="card"><h3>❓ Các điểm cần anh/chị xác nhận</h3><ol class="qs">
-      <li>"Sếp" có phải là A Hiệu không, hay là một người khác?</li>
-      <li>Ngân có cần kiểm tra/bổ sung giấy tờ trước khi chuyển A Hiệu không?</li>
-      <li>Hạn xử lý chuẩn của từng công đoạn bao nhiêu ngày (số trên sơ đồ đang là giả định)?</li>
-      <li>Chỉ A Trường trình ký, hay người khác cũng được trình ký?</li>
-      <li>"Đã ứng" là khách tạm ứng trước, hay nhân viên ứng tiền đi làm (chi phí)?</li>
-      <li>Có được trả sản phẩm khi khách còn nợ không?</li>
-      <li>Khách quyết định làm dịch vụ từ lúc đăng ký hay sau khi có sản phẩm đo?</li>
-      <li>Báo giá dịch vụ có bảng giá cố định hay tùy hồ sơ? Có cần in phiếu thu / báo giá?</li>
-      <li>Có cần nhắn SMS/Zalo báo khách khi có sản phẩm / có sổ không?</li>
-      <li>Có cần đính kèm file (bản vẽ, scan giấy tờ) vào hồ sơ không?</li>
-    </ol></div></div>`;
+      <tr><td><b>Sếp</b></td><td>Toàn bộ</td><td>Xem báo cáo, tài chính, nhắc việc</td></tr></tbody></table></div>`;
 }
 
 /* ================= CHI TIẾT HỒ SƠ ================= */
